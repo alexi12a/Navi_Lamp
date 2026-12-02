@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>navi lamp — Navega la oscuridad, transforma el miedo en aventura</title>
+  <!-- Tipografías Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="day-mode">
+
+  <!-- CABECERA -->
+  <header class="site-header">
+    <nav class="nav-container">
+      <a href="#inicio" class="logo-link" aria-label="Inicio navi lamp">
+        <img class="brand-logo" src="LOGO%20PNG.png" data-day-src="LOGO%20PNG.png" data-night-src="LOGO%20NEGATIVO.png" alt="" />
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#conoce-navi">Conoce a Navi</a></li>
+        <li><a href="#simulador">Recomendaciones de uso</a></li>
+        <li><a href="#compra">Compra</a></li>
+      </ul>
+
+      <button id="themeToggle" class="theme-btn" aria-label="Alternar modo día y noche">
+        <span class="theme-icon">🌙</span>
+        <span class="theme-text">Modo Noche</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- SECCIÓN HERO -->
+    <section id="inicio" class="hero-section">
+      <div class="hero-content">
+        <div class="hero-cover-copy">
+          <div class="hero-brand-heading">
+            <img class="hero-brand-logo" src="LOGO%20PNG.png" data-day-src="LOGO%20PNG.png" data-night-src="LOGO%20NEGATIVO.png" alt="navi lamp" />
+            <span class="hero-heading-divider" aria-hidden="true"></span>
+            <h1 class="hero-title">
+              Navega la oscuridad,<br />
+              transforma el miedo<br />
+              en <span class="italic-accent">aventura</span>
+            </h1>
+          </div>
+        </div>
+
+        <!-- Lámpara Navi Interactiva con Halo Radial -->
+        <div class="lamp-stage" id="lampStage" title="Haz clic para encender o cambiar intensidad">
+          <div class="radial-halo halo-outer"></div>
+          <div class="radial-halo halo-inner"></div>
+
+          <img class="navi-lamp-photo" src="Lampara.png" alt="Lámpara Navi encendida" />
+        </div>
+
+        <img class="hero-cover-art" src="NI%C3%91O%20NUBE.png" alt="Un niño llevando una lámpara Navi sobre las nubes" />
+
+        <div class="hero-subtitle-block">
+          <h2>¡Conoce a <strong>navi</strong>!</h2>
+          <p>Una luz de noche interactiva para que los niños exploren su autonomía</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: COMPAÑERA DE SUEÑOS (Ilustración niña durmiendo) -->
+    <section id="conoce-navi" class="story-section">
+      <div class="section-grid">
+        <div class="illustration-card">
+          <img class="story-svg" src="Ni%C3%B1a%20abrazo.png" alt="Niña abrazando una lámpara Navi mientras duerme" />
+        </div>
+
+        <div class="story-text">
+          <h2>Conoce a navi</h2>
+          <p>
+            <strong>navi lamp</strong> está pensada para ser ligera, táctil y amigable. Los niños pueden abrazarla en la cama, llevarla consigo si despiertan a medianoche y sentir que tienen el control de su propia luz.
+          </p>
+          <ul class="feature-list">
+            <li><strong>Luz cálida ámbar:</strong> No interrumpe el ciclo natural del sueño.</li>
+            <li><strong>Cuerpo ergonómico y seguro:</strong> Sin bordes filosos ni calor al tacto.</li>
+            <li><strong>Portátil y ligera:</strong> Ideal para llevar de la cama al pasillo sin miedo.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: SIMULADOR INTERACTIVO DE LUZ -->
+    <section id="simulador" class="simulator-section">
+      <div class="simulator-box">
+        <h2>Recomendaciones de uso</h2>
+        <p>Descubre el uso y explora como puedes aprovechar los productos adicionales</p>
+
+        <div class="brightness-controls" role="group" aria-label="Niveles de brillo">
+          <button class="level-btn" data-level="0">Decora!</button>
+          <button class="level-btn" data-level="1">Inspírate</button>
+          <button class="level-btn active" data-level="2">Interactúa</button>
+        </div>
+
+        <p id="levelDescription" class="level-caption">
+          <strong>Modo Aventura:</strong> Brillo cálido equilibrado para caminar con confianza por la habitación.
+        </p>
+
+        <div id="customizationProducts" class="customization-products" hidden>
+          <p class="customization-message">Personaliza tu navi por completo y haz que tenga tu esencia</p>
+          <div class="customization-gallery">
+            <figure class="customization-item">
+              <img src="Stickers.png" alt="Stickers para personalizar Navi" />
+              <figcaption>Stickers</figcaption>
+            </figure>
+            <figure class="customization-item">
+              <img src="Caja%20colores.png" alt="Caja de colores Navi" />
+              <figcaption>Caja de colores</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div id="bedtimeStory" class="customization-products bedtime-story" hidden>
+          <p class="customization-message">Arma una rutina e inspira valentía antes de dormir con el libro de cuentos</p>
+          <div class="customization-gallery customization-gallery--book">
+            <figure class="customization-item">
+              <img src="Cuentos.png" alt="Libro de cuentos para dormir con Navi" />
+              <figcaption>Libro de cuentos</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div id="interactionProducts" class="customization-products" hidden>
+          <p class="customization-message">Adáptala a tus necesidades y a tu imaginación</p>
+          <div class="customization-gallery customization-gallery--uses">
+            <figure class="customization-item">
+              <img src="usos.png" alt="Tres formas de usar la lámpara Navi" />
+              <figcaption>Opciones para usar Navi</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: COMPRA EN LÍNEA -->
+    <section id="compra" class="shop-section">
+      <div class="shop-scene">
+        <div class="shop-callout">
+          <span class="tag-pill">Compra en línea</span>
+          <h2>Comienza la aventura</h2>
+          <p>Descubre Navi Lamp y acompaña sus noches con luz, cuentos y creatividad.</p>
+          <button class="shop-button" type="button" disabled>Comprar en línea</button>
+          <p class="shop-note">Disponible próximamente.</p>
+        </div>
+        <img
+          class="shop-resource"
+          src="../grande.png"
+          alt="Niños imaginan aventuras con Navi: exploran, navegan y viajan al espacio con su lámpara."
+        />
+      </div>
+    </section>
+  </main>
+
+  <script src="sketch.js"></script>
+</body>
+</html>
